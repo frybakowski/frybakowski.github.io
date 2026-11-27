@@ -3,16 +3,18 @@
     "name": "Filip Rybakowski",
     "role": "Software Engineer · Full-stack and Architecture",
     "headline": "Building [scalable] products end to end, with code and AI.",
-    "intro": "Software engineer with 10+ years across web, mobile and desktop. I take responsibility for the whole lifecycle, from frontend and backend to delivery, security and maintenance, and use AI agents every day to do it faster and safer.",
+    "intro": "Software engineer with 10+ years across web, mobile and desktop. I take responsibility for the whole lifecycle, from frontend and backend to delivery and maintenance, and use AI agents every day to do it faster and safer.",
     "email": "filip.rybakowski@gmail.com",
     "phone": "+48 665 469 526",
+    "location": "Remote · Poland (Poznan)",
+    "cvSummary": "Software engineer and architect with 10+ years across web, mobile and desktop, owning products end to end: frontend, backend, CI/CD, store releases and maintenance. Use Claude Code daily at every stage of development and build team plugins around it. Open to remote work worldwide.",
     "photo": "/assets/img/avatar.webp"
   },
   "about": {
     "title": "Owning software from [idea to production].",
     "paragraphs": [
       "I'm a software engineer and architect who works across the whole stack and lifecycle: React, TypeScript and React Native on the front, Node.js, Meteor and MongoDB on the back, and Docker with CI/CD pipelines, releases and ongoing maintenance to run it all. I ship web, mobile and desktop products, and I have also built and published mobile games and independent products end to end.",
-      "With AI in every stage of development, one engineer can now carry responsibility across many areas, from interface to infrastructure, security and scalability. I use Claude Code daily for planning, implementation, review and testing, and build the team tooling around it: custom plugins for code review, test generation and task planning. I have shaped system architecture, owned mobile releases on Google Play and the App Store, and like working in agile teams on products people rely on."
+      "With AI in every stage of development, one engineer can now carry responsibility across many areas, from interface to infrastructure and scalability. I use Claude Code daily for planning, implementation, review and testing, and build the team tooling around it: custom plugins for code review, test generation and task planning. I have shaped system architecture, owned mobile releases on Google Play and the App Store, and like working in agile teams on products people rely on."
     ],
     "stats": [
       {
@@ -33,7 +35,6 @@
         "DevOps and CI/CD",
         "Deployment and releases",
         "Scalability",
-        "Security",
         "Maintenance"
       ]
     }
@@ -49,13 +50,12 @@
       "role": "Software Engineer & Frontend Architect",
       "project": "Cross-platform web and mobile product suite",
       "points": [
-        "Own the frontend architecture of several web apps and React Native apps: shared web and mobile component libraries with Storybook, module boundaries, state and data-fetching conventions, and build tooling.",
-        "Fully responsible for the React Native mobile apps, end to end: implementation, release builds, store listings, publishing and ongoing maintenance on Google Play and the App Store.",
-        "Build and maintain CI/CD on Jenkins and Azure, including pipelines running on VMs that build and sign the mobile apps for release.",
-        "Implemented real-time features with SignalR and enterprise authentication with Azure AD (MSAL).",
-        "Led performance, cross-browser and accessibility improvements.",
-        "Work with Claude Code in daily development, with AI involved in every stage of the flow: task analysis and planning, implementation, code review and test writing.",
-        "Built and maintain a shared Claude Code plugin marketplace for all frontend repositories, with skills, agents and commands for code review, test generation, implementation planning, changelogs and task analysis."
+        "Own the frontend architecture of 2 web apps and 2 React Native apps: shared web and mobile component libraries for a consistent UI, module boundaries, data-fetching conventions and build tooling. Main contributor to the admin web app, the web component library (67 Storybook stories) and the newest React Native app.",
+        "Fully responsible for the React Native apps end to end: implementation, releases, store listings and maintenance on Google Play and the App Store.",
+        "Build and maintain CI/CD, moved from Jenkins to Azure Pipelines: parameterised pipelines (fastlane, Gradle) that build, sign and publish the mobile apps to TestFlight and Google Play.",
+        "Implemented real-time features with SignalR and enterprise authentication with Azure AD B2C (MSAL).",
+        "Work with Claude Code daily, with AI in every stage of the flow: task analysis and planning, implementation, code review and test writing.",
+        "Built and maintain a shared Claude Code plugin marketplace used across six frontend repositories: multi-agent code review, test and changelog generation, and Jira-aware task analysis. Predefined team conventions mean agents do not rebuild context on every run, which sped up delivery and saved tokens."
       ],
       "tech": [
         "React",
@@ -74,6 +74,7 @@
         "App Store",
         "Jenkins",
         "Azure",
+        "fastlane",
         "CI/CD",
         "Claude Code",
         "AI agents"
@@ -84,12 +85,12 @@
       "role": "Software Engineer (Fullstack)",
       "project": "Real-time alarm platform for healthcare",
       "points": [
-        "Shaped the architecture in the early years and evolved it since: a modular Meteor backend and React client delivering critical alarms to staff on Android, iOS and Windows desktop, with clear module boundaries, an internal event bus and a real-time data flow.",
-        "Contributed to the security and data model: method-level authorization, encrypted patient data and audited access, and the integration architecture towards external healthcare systems.",
-        "Integrated external nurse-call, intercom and device systems over RabbitMQ (AMQP), plus SIP and WebRTC audio calls.",
-        "Introduced integration and browser test suites, Dockerized the service and moved delivery to CI/CD, with jobs and pipelines on Jenkins and GitLab.",
-        "Work with Claude Code in daily development, with AI involved in every stage of the flow: task analysis and planning, implementation, code review and test writing.",
-        "Built custom Claude Code plugins for the team: a multi-agent code review pipeline (correctness, security, data model, API integrity, regression risk, adversarial challenger, confidence scoring), test preparation and implementation planning, plus domain agents backed by documented team standards."
+        "Shaped the architecture in the early years and evolved it since, in a rotating team of 10+: a modular Meteor backend and React client delivering critical alarms to staff on Android, iOS and Windows desktop, with an internal event bus and real-time data flow.",
+        "Contributed to the security and data model (method-level authorization, encrypted patient data, audited access) and to the integration architecture.",
+        "Integrated external nurse-call, intercom and device systems over RabbitMQ (AMQP), plus SIP and WebRTC audio calls, for several healthcare facilities.",
+        "Introduced integration and browser tests, Dockerized the service and moved delivery to CI/CD on Jenkins and GitLab.",
+        "Work with Claude Code daily, with AI in every stage of the flow: task analysis and planning, implementation, code review and test writing.",
+        "Use the team's custom Claude Code plugins in daily work: a multi-agent code review pipeline (correctness, security, data model, API integrity, regression risk, adversarial challenger, confidence scoring), test preparation and implementation planning, with predefined context and review guidelines that make agent runs faster and cheaper."
       ],
       "tech": [
         "Meteor",
@@ -115,9 +116,9 @@
       "role": "Independent Software Engineer & Architect (end-to-end)",
       "project": "Multilingual printable coloring pages service",
       "points": [
-        "Architected, designed and built the whole product alone, from database and CMS to a Next.js site in 10 languages with static generation, SEO, Google Consent Mode v2 and ad and analytics integration.",
+        "Architected, designed and built the whole product alone: database, CMS and a Next.js site with thousands of pages in 10 languages, static generation, SEO, Google Consent Mode v2 and ad and analytics integration.",
         "Run a headless CMS (Strapi) on PostgreSQL, deployed with Docker Compose, nginx and PM2.",
-        "Automated the content pipeline: bulk import scripts, image processing and watermarking with Sharp, and AI-generated descriptions through the OpenAI API."
+        "Automated the content pipeline: bulk import, image processing and watermarking (Sharp), and AI-generated descriptions via the OpenAI API."
       ],
       "tech": [
         "Next.js",
@@ -142,7 +143,7 @@
       "project": "Land registry number lookup service",
       "points": [
         "Designed the architecture and built a web service that finds land and mortgage register numbers from parcel numbers, from idea to production.",
-        "Implemented user accounts and authentication, a paid-order flow with Stripe payments, and a REST API on a Node.js backend.",
+        "Implemented user accounts and authentication, a paid-order flow with Stripe payments, and a REST API on a Node.js backend, working with data covering millions of land parcels and serving paying clients.",
         "Covered the surrounding product work: payment webhooks, user data handling and day-to-day operations."
       ],
       "tech": [
@@ -158,7 +159,7 @@
       "role": "Game Developer (sole developer, end-to-end)",
       "project": "Two mobile business-simulation games for Android and iOS",
       "points": [
-        "Created two published games, Rat Race: The Factory and Dino Zoo Tycoon, for a mobile games studio, owning everything from game design to store release.",
+        "Created two published games, Rat Race: The Factory and Dino Zoo Tycoon, owning everything from game design to store release. Both ran for several years with tens of thousands of downloads, ads and in-app purchases.",
         "Designed the game mechanics and economy, and produced the assets: graphics, UI, animations and audio.",
         "Implemented the games in ES6 on the Phaser engine with Webpack and Babel, packaged them as native apps with Cordova and localized them.",
         "Integrated monetization (AdMob ads, remove-ads and other in-app purchases on Google Play) and Facebook sharing.",
@@ -258,7 +259,7 @@
         "Modular monoliths",
         "Real-time systems",
         "Integration design",
-        "Security and data modeling",
+        "Data modeling",
         "Technical decisions"
       ]
     },

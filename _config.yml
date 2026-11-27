@@ -1,6 +1,6 @@
 title: Filip Rybakowski
 tagline: Software Engineer, full-stack, architecture and AI
-description: Software engineer and architect with 10+ years across web, mobile and desktop. Owns products end to end, from frontend and backend to delivery, security and maintenance, with AI-assisted development.
+description: Software engineer and architect with 10+ years across web, mobile and desktop. Owns products end to end, from frontend and backend to delivery and maintenance, with AI-assisted development.
 url: https://frybakowski.github.io
 baseurl: ""
 lang: en
@@ -15,7 +15,7 @@ plugins:
   - jekyll-seo-tag
 
 include: [_pages]
-exclude: [Gemfile, Gemfile.lock, PLAN.md, README.md, LICENCE.md, vendor, Rybakowski_Filip_CV.docx.pdf]
+exclude: [Gemfile, Gemfile.lock, PLAN.md, README.md, LICENCE.md, vendor, cv, Rybakowski_Filip_CV.docx.pdf]
 
 defaults:
   - scope:

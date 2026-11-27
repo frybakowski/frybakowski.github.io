@@ -2,3 +2,6 @@ _site/
 .sass-cache/
 .jekyll-metadata
 .idea
+cv/out/
+cv/companies.private.json
+Rybakowski_Filip_CV.docx.pdf
