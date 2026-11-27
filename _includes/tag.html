@@ -1,0 +1,2 @@
+{% assign slug = site.data.icons[include.tag] -%}
+<li{% if include.class %} class="{{ include.class }}"{% endif %}>{% if slug %}<span class="tags__icon" style="--icon: url('https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/{{ slug }}.svg')" aria-hidden="true"></span>{% endif %}{{ include.tag }}</li>

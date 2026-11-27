@@ -1,0 +1,441 @@
+{
+  "profile": {
+    "name": "Filip Rybakowski",
+    "role": "Software Engineer · Full-stack and Architecture",
+    "headline": "Building [scalable] products end to end, with code and AI.",
+    "intro": "Software engineer with 10+ years across web, mobile and desktop. I take responsibility for the whole lifecycle, from frontend and backend to delivery, security and maintenance, and use AI agents every day to do it faster and safer.",
+    "email": "filip.rybakowski@gmail.com",
+    "phone": "+48 665 469 526",
+    "photo": "/assets/img/avatar.webp"
+  },
+  "about": {
+    "title": "Owning software from [idea to production].",
+    "paragraphs": [
+      "I'm a software engineer and architect who works across the whole stack and lifecycle: React, TypeScript and React Native on the front, Node.js, Meteor and MongoDB on the back, and Docker with CI/CD pipelines, releases and ongoing maintenance to run it all. I ship web, mobile and desktop products, and I have also built and published mobile games and independent products end to end.",
+      "With AI in every stage of development, one engineer can now carry responsibility across many areas, from interface to infrastructure, security and scalability. I use Claude Code daily for planning, implementation, review and testing, and build the team tooling around it: custom plugins for code review, test generation and task planning. I have shaped system architecture, owned mobile releases on Google Play and the App Store, and like working in agile teams on products people rely on."
+    ],
+    "stats": [
+      {
+        "value": "10+",
+        "label": "Years of experience"
+      },
+      {
+        "value": "3",
+        "label": "Platforms: web, mobile, desktop"
+      }
+    ],
+    "areas": {
+      "title": "Areas I take ownership of",
+      "items": [
+        "Frontend",
+        "Backend",
+        "Mobile",
+        "DevOps and CI/CD",
+        "Deployment and releases",
+        "Scalability",
+        "Security",
+        "Maintenance"
+      ]
+    }
+  },
+  "education": {
+    "period": "2012 - 2016",
+    "school": "Poznan University of Technology",
+    "degree": "IT Engineer"
+  },
+  "experience": [
+    {
+      "period": "2021 - Present",
+      "role": "Software Engineer & Frontend Architect",
+      "project": "Cross-platform web and mobile product suite",
+      "points": [
+        "Own the frontend architecture of several web apps and React Native apps: shared web and mobile component libraries with Storybook, module boundaries, state and data-fetching conventions, and build tooling.",
+        "Fully responsible for the React Native mobile apps, end to end: implementation, release builds, store listings, publishing and ongoing maintenance on Google Play and the App Store.",
+        "Build and maintain CI/CD on Jenkins and Azure, including pipelines running on VMs that build and sign the mobile apps for release.",
+        "Implemented real-time features with SignalR and enterprise authentication with Azure AD (MSAL).",
+        "Led performance, cross-browser and accessibility improvements.",
+        "Work with Claude Code in daily development, with AI involved in every stage of the flow: task analysis and planning, implementation, code review and test writing.",
+        "Built and maintain a shared Claude Code plugin marketplace for all frontend repositories, with skills, agents and commands for code review, test generation, implementation planning, changelogs and task analysis."
+      ],
+      "tech": [
+        "React",
+        "React Native",
+        "TypeScript",
+        "Webpack",
+        "Rollup",
+        "Storybook",
+        "Jest",
+        "SignalR",
+        "MSAL",
+        "Styled Components",
+        "React Query",
+        "i18next",
+        "Google Play",
+        "App Store",
+        "Jenkins",
+        "Azure",
+        "CI/CD",
+        "Claude Code",
+        "AI agents"
+      ]
+    },
+    {
+      "period": "2019 - 2026",
+      "role": "Software Engineer (Fullstack)",
+      "project": "Real-time alarm platform for healthcare",
+      "points": [
+        "Shaped the architecture in the early years and evolved it since: a modular Meteor backend and React client delivering critical alarms to staff on Android, iOS and Windows desktop, with clear module boundaries, an internal event bus and a real-time data flow.",
+        "Contributed to the security and data model: method-level authorization, encrypted patient data and audited access, and the integration architecture towards external healthcare systems.",
+        "Integrated external nurse-call, intercom and device systems over RabbitMQ (AMQP), plus SIP and WebRTC audio calls.",
+        "Introduced integration and browser test suites, Dockerized the service and moved delivery to CI/CD, with jobs and pipelines on Jenkins and GitLab.",
+        "Work with Claude Code in daily development, with AI involved in every stage of the flow: task analysis and planning, implementation, code review and test writing.",
+        "Built custom Claude Code plugins for the team: a multi-agent code review pipeline (correctness, security, data model, API integrity, regression risk, adversarial challenger, confidence scoring), test preparation and implementation planning, plus domain agents backed by documented team standards."
+      ],
+      "tech": [
+        "Meteor",
+        "Node.js",
+        "React",
+        "Cordova",
+        "Electron",
+        "MongoDB",
+        "RabbitMQ",
+        "SIP",
+        "WebRTC",
+        "Docker",
+        "Jenkins",
+        "GitLab CI",
+        "Mocha",
+        "Pytest",
+        "Claude Code",
+        "AI agents"
+      ]
+    },
+    {
+      "period": "2024 - 2025",
+      "role": "Independent Software Engineer & Architect (end-to-end)",
+      "project": "Multilingual printable coloring pages service",
+      "points": [
+        "Architected, designed and built the whole product alone, from database and CMS to a Next.js site in 10 languages with static generation, SEO, Google Consent Mode v2 and ad and analytics integration.",
+        "Run a headless CMS (Strapi) on PostgreSQL, deployed with Docker Compose, nginx and PM2.",
+        "Automated the content pipeline: bulk import scripts, image processing and watermarking with Sharp, and AI-generated descriptions through the OpenAI API."
+      ],
+      "tech": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "next-intl",
+        "Strapi",
+        "PostgreSQL",
+        "Docker",
+        "nginx",
+        "PM2",
+        "Sharp",
+        "OpenAI API",
+        "Google Analytics 4",
+        "AdSense"
+      ]
+    },
+    {
+      "period": "2023",
+      "role": "Freelance Software Engineer & Architect (end-to-end)",
+      "project": "Land registry number lookup service",
+      "points": [
+        "Designed the architecture and built a web service that finds land and mortgage register numbers from parcel numbers, from idea to production.",
+        "Implemented user accounts and authentication, a paid-order flow with Stripe payments, and a REST API on a Node.js backend.",
+        "Covered the surrounding product work: payment webhooks, user data handling and day-to-day operations."
+      ],
+      "tech": [
+        "React",
+        "Node.js",
+        "REST API",
+        "Stripe",
+        "JavaScript"
+      ]
+    },
+    {
+      "period": "2018 - 2020",
+      "role": "Game Developer (sole developer, end-to-end)",
+      "project": "Two mobile business-simulation games for Android and iOS",
+      "points": [
+        "Created two published games, Rat Race: The Factory and Dino Zoo Tycoon, for a mobile games studio, owning everything from game design to store release.",
+        "Designed the game mechanics and economy, and produced the assets: graphics, UI, animations and audio.",
+        "Implemented the games in ES6 on the Phaser engine with Webpack and Babel, packaged them as native apps with Cordova and localized them.",
+        "Integrated monetization (AdMob ads, remove-ads and other in-app purchases on Google Play) and Facebook sharing.",
+        "Handled releases: app signing, store listings, privacy policy and updates on Google Play and the App Store."
+      ],
+      "tech": [
+        "JavaScript (ES6)",
+        "Phaser",
+        "Webpack",
+        "Babel",
+        "Cordova",
+        "Cocoon",
+        "AdMob",
+        "In-app purchases",
+        "Game design",
+        "Pixel and UI art"
+      ]
+    },
+    {
+      "period": "2018 - 2019",
+      "role": "Software Engineer, Web Applications",
+      "project": "Large public web portal",
+      "points": [
+        "Set up the frontend architecture and a responsive design system.",
+        "Tuned performance and cross-browser compatibility."
+      ],
+      "tech": [
+        "AngularJS",
+        "TypeScript",
+        "RxJS",
+        "Webpack",
+        "SCSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "period": "2017 - 2018",
+      "role": "Software Engineer, Web Applications",
+      "project": "Booking platform module",
+      "points": [
+        "Delivered a new module in a high-traffic booking product, focused on frontend structure and performance."
+      ],
+      "tech": [
+        "React",
+        "Webpack",
+        "SCSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "period": "2015 - 2017",
+      "role": "Software Engineer (JavaScript)",
+      "project": "Early career: CRM, job platform, web components, intranet",
+      "points": [
+        "Worked on several web products, from CRM and recruitment platforms to component libraries.",
+        "Built a broad base in unit, E2E and functional testing and in build tooling."
+      ],
+      "tech": [
+        "AngularJS",
+        "Polymer",
+        "Meteor",
+        "Gulp",
+        "Grunt",
+        "Karma",
+        "Protractor",
+        "Mocha",
+        "Selenium"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "AI-assisted engineering",
+      "core": [
+        "Claude Code",
+        "Agentic workflows",
+        "AI in every dev stage"
+      ],
+      "more": [
+        "Custom plugins, agents and skills",
+        "Plugin marketplaces",
+        "AI code review",
+        "AI test generation",
+        "AI task planning",
+        "Prompt engineering",
+        "MCP"
+      ]
+    },
+    {
+      "title": "Architecture and ownership",
+      "core": [
+        "System architecture",
+        "End-to-end ownership",
+        "Code review"
+      ],
+      "more": [
+        "Modular monoliths",
+        "Real-time systems",
+        "Integration design",
+        "Security and data modeling",
+        "Technical decisions"
+      ]
+    },
+    {
+      "title": "Frontend",
+      "core": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "HTML5",
+        "SCSS"
+      ],
+      "more": [
+        "Angular",
+        "Tailwind CSS",
+        "Material UI",
+        "Styled Components",
+        "Storybook",
+        "i18n",
+        "SEO",
+        "Accessibility"
+      ]
+    },
+    {
+      "title": "Backend and data",
+      "core": [
+        "Node.js",
+        "REST API",
+        "WebSockets",
+        "MongoDB",
+        "PostgreSQL"
+      ],
+      "more": [
+        "Meteor",
+        "Strapi",
+        "Stripe",
+        "SignalR",
+        "RabbitMQ",
+        "SIP / WebRTC"
+      ]
+    },
+    {
+      "title": "Mobile and desktop",
+      "core": [
+        "React Native",
+        "Cordova",
+        "Electron"
+      ],
+      "more": [
+        "Android",
+        "iOS",
+        "Google Play",
+        "App Store",
+        "Release and maintenance"
+      ]
+    },
+    {
+      "title": "Game development",
+      "core": [
+        "Phaser",
+        "Game design"
+      ],
+      "more": [
+        "Asset creation",
+        "AdMob",
+        "In-app purchases",
+        "Store releases"
+      ]
+    },
+    {
+      "title": "Testing",
+      "core": [
+        "Jest",
+        "Mocha"
+      ],
+      "more": [
+        "Selenium",
+        "Pytest",
+        "Karma",
+        "Protractor",
+        "Integration tests"
+      ]
+    },
+    {
+      "title": "DevOps and ways of working",
+      "core": [
+        "CI/CD",
+        "Jenkins",
+        "Docker",
+        "Git",
+        "Agile"
+      ],
+      "more": [
+        "Azure",
+        "GitLab CI",
+        "Pipelines on VMs",
+        "Mobile build automation",
+        "Webpack",
+        "Rollup"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Real-time alarm platform for healthcare",
+      "kind": "Fullstack: web, Android, iOS, desktop",
+      "description": "Delivers critical alarms from nurse-call systems, intercoms and devices to the right staff member within seconds, with audio calls and escalation. Built for reliability, real-time sync and one codebase for every platform.",
+      "tech": [
+        "Meteor",
+        "Node.js",
+        "React",
+        "Cordova",
+        "Electron",
+        "MongoDB",
+        "RabbitMQ",
+        "WebRTC"
+      ]
+    },
+    {
+      "title": "Cross-platform web and mobile product suite",
+      "kind": "Frontend: web and React Native",
+      "description": "A family of web apps and mobile apps sharing component libraries, enterprise login and real-time updates, with strong focus on performance, consistency and testability.",
+      "tech": [
+        "React",
+        "React Native",
+        "TypeScript",
+        "SignalR",
+        "Storybook",
+        "Jest"
+      ]
+    },
+    {
+      "title": "Mobile business-simulation games",
+      "kind": "Game development: Android and iOS",
+      "description": "Two published mobile games built end to end, from game design, graphics and audio to implementation, monetization and store release.",
+      "tech": [
+        "Phaser",
+        "JavaScript (ES6)",
+        "Webpack",
+        "Cordova",
+        "AdMob",
+        "In-app purchases"
+      ]
+    },
+    {
+      "title": "Land registry number lookup service",
+      "kind": "Fullstack: web, payments",
+      "description": "A paid web service that finds land and mortgage register numbers from parcel numbers, with user accounts, Stripe payments and a REST API.",
+      "tech": [
+        "React",
+        "Node.js",
+        "REST API",
+        "Stripe"
+      ]
+    },
+    {
+      "title": "Multilingual coloring pages service",
+      "kind": "Fullstack: Next.js, headless CMS, AI",
+      "description": "A full printable coloring pages service in 10 languages: Next.js frontend, Strapi CMS with PostgreSQL, an automated image and content pipeline and AI-generated descriptions, architected, built and run independently.",
+      "tech": [
+        "Next.js",
+        "Tailwind CSS",
+        "Strapi",
+        "PostgreSQL",
+        "Docker",
+        "OpenAI API"
+      ]
+    }
+  ],
+  "contact": {
+    "text": "Have a project, a role or just a question? Write to me, I usually reply within a day.",
+    "topics": [
+      "Fullstack product development, end to end",
+      "Architecture and technical decisions",
+      "AI-assisted engineering workflows and tooling",
+      "Mobile app delivery to Google Play and the App Store"
+    ]
+  }
+}

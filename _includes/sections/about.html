@@ -1,0 +1,25 @@
+{% assign about = site.data.cv.about %}
+<section class="section" id="about">
+  <div class="container">
+    <div class="about reveal">
+      <div>
+        <p class="eyebrow">About me</p>
+        <h2 class="section__title">{{ about.title | replace: "[", "<em>" | replace: "]", "</em>" }}</h2>
+      </div>
+      <div>
+        {% for para in about.paragraphs %}<p class="about__text">{{ para }}</p>{% endfor %}
+        <ul class="stats">
+          {% for s in about.stats %}
+          <li><strong data-count>{{ s.value }}</strong><span>{{ s.label }}</span></li>
+          {% endfor %}
+          <li class="stats__areas">
+            <span>{{ about.areas.title }}</span>
+            <ul class="tags">
+              {% for area in about.areas.items %}<li class="tags__core">{{ area }}</li>{% endfor %}
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

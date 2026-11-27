@@ -1,0 +1,37 @@
+# Tag name -> Simple Icons slug (https://simpleicons.org). Tags not listed here show no icon.
+"Claude Code": claude
+"JavaScript": javascript
+"TypeScript": typescript
+"React": react
+"Next.js": nextdotjs
+"HTML5": html5
+"SCSS": sass
+"Angular": angular
+"Tailwind CSS": tailwindcss
+"Material UI": mui
+"Styled Components": styledcomponents
+"Storybook": storybook
+"i18n": i18next
+"React Native": react
+"Cordova": apachecordova
+"Electron": electron
+"Android": android
+"Google Play": googleplay
+"App Store": appstore
+"Node.js": nodedotjs
+"MongoDB": mongodb
+"PostgreSQL": postgresql
+"Meteor": meteor
+"Strapi": strapi
+"Stripe": stripe
+"RabbitMQ": rabbitmq
+"Jest": jest
+"Mocha": mocha
+"Selenium": selenium
+"Pytest": pytest
+"Docker": docker
+"Git": git
+"Jenkins": jenkins
+"GitLab CI": gitlab
+"Webpack": webpack
+"Rollup": rollupdotjs

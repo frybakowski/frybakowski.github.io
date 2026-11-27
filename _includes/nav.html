@@ -1,0 +1,17 @@
+{% assign home = '/' | relative_url %}
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="nav__brand" href="{{ home }}#top" aria-label="{{ site.data.cv.profile.name }}">Filip <span>Rybakowski</span></a>
+    <button class="nav__toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__links" id="nav-links" aria-label="Main">
+      <a href="{{ home }}#about">About</a>
+      <a href="{{ home }}#experience">Experience</a>
+      <a href="{{ home }}#skills">Skills</a>
+      <a href="{{ home }}#contact">Contact</a>
+      <a class="btn btn--outline btn--small" href="mailto:{{ site.data.cv.profile.email }}">Email me &rarr;</a>
+    </nav>
+  </div>
+  <div class="nav__progress" id="nav-progress" aria-hidden="true"></div>
+</header>

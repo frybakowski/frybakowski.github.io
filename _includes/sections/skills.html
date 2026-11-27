@@ -1,0 +1,17 @@
+<section class="section" id="skills">
+  <div class="container">
+    <p class="eyebrow">Skills</p>
+    <h2 class="section__title">What I <em>work with</em>.</h2>
+    <div class="skills">
+      {% for group in site.data.cv.skills %}
+      <div class="card skills__group reveal">
+        <h3>{{ group.title }}</h3>
+        <ul class="tags">
+          {% for t in group.core %}{% include tag.html tag=t class="tags__core" %}{% endfor %}
+          {% for t in group.more %}{% include tag.html tag=t %}{% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

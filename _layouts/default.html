@@ -1,61 +1,12 @@
----
-layout: compress
----
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ site.lang }}">
 {% include head.html %}
 <body>
-<header>
-<div id="mySidenav" class="sidenav">
-  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
-
-  {% include menu-links.html %}
-</div>
-
-<!-- Use any element to open the sidenav -->
-<span id="slid" onclick="openNav()"><i class="fa fa-align-left" aria-hidden="true"></i></span>
-  <div class="header-wrapper">
-    <h1 class="header-title">Filip Rybakowski </h1>
-    <h2 class="header-tagline">Software Development</h2>
-  </div>
-  <img class="face-img" src="/images/fr.png">
-  
- 
-  <ul class="community-icons-container">
-    <li>
-	    <a href="https://linkedin.com/in/frybakowski" title="Linkedin" target="_blank">
-		    <i class="fa fa-fw fa-linkedin"></i>
-	    </a>
-    </li>
-    <li>
-	    <a href="https://github.com/frybakowski" title="Github" target="_blank">
-		    <i class="fa fa-fw fa-github"></i>
-	    </a>
-    </li>
-  </ul>
- 
-</header>
-<div id="main">
-
-
-
-
-{{content}}
-
-
-
+{% include nav.html %}
+<main id="top">
+{{ content }}
+</main>
 {% include footer.html %}
-
-</div>
-<script>
-function openNav() {
-    document.getElementById("mySidenav").style.width = "250px";
-}
-function closeNav() {
-    document.getElementById("mySidenav").style.width = "0";    
-}
-</script>
-<link href="//maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css" rel="stylesheet" type="text/css"> 
-{% include analytics.html %}
+<script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
 </body>
 </html>

@@ -1,43 +1,24 @@
-
-title: Filip Rybakowski | Software development
-desctiption: Personal blog about software development.
-url: frybakowski.github.io
-permalink: ':title/'
+title: Filip Rybakowski
+tagline: Software Engineer, full-stack, architecture and AI
+description: Software engineer and architect with 10+ years across web, mobile and desktop. Owns products end to end, from frontend and backend to delivery, security and maintenance, with AI-assisted development.
+url: https://frybakowski.github.io
+baseurl: ""
+lang: en
 
 markdown: kramdown
-baseurl: ""
-
-
-sass:
-    style: compressed
-
-  
-#optimization
-#compress.html
-compress_html:
-  clippings: [html,div, p, ul, td, h1, h2, h3, h4,link, meta, footer, nav, img, header, hr, br, head, style, li, ul, ol, time, main, script, title]
-  comments: ["<!-- ", " -->"]
-  endings: [all]
-  ignore:
-    envs: [local]
-  blanklines: false
-  profile: false
-  startings: []
-
 highlight: rouge
 
+sass:
+  style: compressed
 
-# Tracker
-analytics: UA-91762958-1
-
-# Comments
-disqus-shortname: frybakowski-github-io
-
-# Contact form
-# Go to https://getsimpleform.com and get a API token by signing up with your email and enter that here
-api-token:   
+plugins:
+  - jekyll-seo-tag
 
 include: [_pages]
-version: 0.8
+exclude: [Gemfile, Gemfile.lock, PLAN.md, README.md, LICENCE.md, vendor, Rybakowski_Filip_CV.docx.pdf]
 
-gems: [jekyll-paginate, jekyll-seo-tag]
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og.png
