@@ -1,16 +1,29 @@
+{% include i18n.html %}
 {% assign home = '/' | relative_url %}
+{% if lang == 'pl' %}{% assign home = '/pl/' | relative_url %}{% endif %}
 <header class="nav" id="nav">
   <div class="container nav__inner">
-    <a class="nav__brand" href="{{ home }}#top" aria-label="{{ site.data.cv.profile.name }}">Filip <span>Rybakowski</span></a>
-    <button class="nav__toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+    <a class="nav__brand" href="{{ home }}#top" aria-label="{{ cv.profile.name }}">Filip <span>Rybakowski</span></a>
+    <button class="nav__toggle" type="button" aria-label="{{ t.toggle_menu }}" aria-expanded="false" aria-controls="nav-links">
       <span></span><span></span>
     </button>
-    <nav class="nav__links" id="nav-links" aria-label="Main">
-      <a href="{{ home }}#about">About</a>
-      <a href="{{ home }}#experience">Experience</a>
-      <a href="{{ home }}#skills">Skills</a>
-      <a href="{{ home }}#contact">Contact</a>
-      <a class="btn btn--outline btn--small" href="mailto:{{ site.data.cv.profile.email }}">Email me &rarr;</a>
+    <nav class="nav__links" id="nav-links" aria-label="{{ t.nav_label }}">
+      <a href="{{ home }}#about">{{ t.nav_about }}</a>
+      <a href="{{ home }}#experience">{{ t.nav_experience }}</a>
+      <a href="{{ home }}#skills">{{ t.nav_skills }}</a>
+      <a href="{{ home }}#contact">{{ t.nav_contact }}</a>
+      {% if page.alt_url %}
+      <div class="nav__lang" role="group" aria-label="{{ t.language }}">
+        {% if lang == 'pl' %}
+        <a href="{{ page.alt_url | relative_url }}" hreflang="en" lang="en" data-lang-switch>EN</a>
+        <span aria-current="true">PL</span>
+        {% else %}
+        <span aria-current="true">EN</span>
+        <a href="{{ page.alt_url | relative_url }}" hreflang="pl" lang="pl" data-lang-switch>PL</a>
+        {% endif %}
+      </div>
+      {% endif %}
+      <a class="btn btn--outline btn--small" href="mailto:{{ cv.profile.email }}">{{ t.email_me }}</a>
     </nav>
   </div>
   <div class="nav__progress" id="nav-progress" aria-hidden="true"></div>

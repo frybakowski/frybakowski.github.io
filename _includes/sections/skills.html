@@ -1,14 +1,15 @@
+{% include i18n.html %}
 <section class="section" id="skills">
   <div class="container">
-    <p class="eyebrow">Skills</p>
-    <h2 class="section__title">What I <em>work with</em>.</h2>
+    <p class="eyebrow">{{ t.skills_eyebrow }}</p>
+    <h2 class="section__title">{{ t.skills_title | replace: "[", "<em>" | replace: "]", "</em>" }}</h2>
     <div class="skills">
-      {% for group in site.data.cv.skills %}
+      {% for group in cv.skills %}
       <div class="card skills__group reveal">
         <h3>{{ group.title }}</h3>
         <ul class="tags">
-          {% for t in group.core %}{% include tag.html tag=t class="tags__core" %}{% endfor %}
-          {% for t in group.more %}{% include tag.html tag=t %}{% endfor %}
+          {% for skill in group.core %}{% include tag.html tag=skill class="tags__core" %}{% endfor %}
+          {% for skill in group.more %}{% include tag.html tag=skill %}{% endfor %}
         </ul>
       </div>
       {% endfor %}

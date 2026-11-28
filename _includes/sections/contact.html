@@ -1,11 +1,12 @@
-{% assign p = site.data.cv.profile %}
-{% assign c = site.data.cv.contact %}
+{% include i18n.html %}
+{% assign p = cv.profile %}
+{% assign c = cv.contact %}
 <section class="section" id="contact">
   <div class="container">
     <div class="contact reveal">
       <div class="contact__intro">
-        <p class="eyebrow">Contact</p>
-        <h2 class="section__title">Let's <em>talk</em>.</h2>
+        <p class="eyebrow">{{ t.contact_eyebrow }}</p>
+        <h2 class="section__title">{{ t.contact_title | replace: "[", "<em>" | replace: "]", "</em>" }}</h2>
         <p class="contact__text">{{ c.text }}</p>
         <ul class="contact__topics">
           {% for topic in c.topics %}<li>{{ topic }}</li>{% endfor %}
@@ -13,18 +14,18 @@
       </div>
       <div class="contact__cards">
         <div class="card contact__card">
-          <p class="contact__label">Email</p>
+          <p class="contact__label">{{ t.label_email }}</p>
           <a class="contact__value" href="mailto:{{ p.email }}">{{ p.email }}</a>
           <div class="contact__actions">
-            <a class="btn btn--small" href="mailto:{{ p.email }}">Write to me</a>
-            <button class="btn btn--outline btn--small" type="button" data-copy="{{ p.email }}">Copy email</button>
+            <a class="btn btn--small" href="mailto:{{ p.email }}">{{ t.write_me }}</a>
+            <button class="btn btn--outline btn--small" type="button" data-copy="{{ p.email }}" data-label="{{ t.copy_email }}" data-copied="{{ t.copied }}">{{ t.copy_email }}</button>
           </div>
         </div>
         <div class="card contact__card">
-          <p class="contact__label">Phone</p>
+          <p class="contact__label">{{ t.label_phone }}</p>
           <a class="contact__value" href="tel:{{ p.phone | remove: ' ' }}">{{ p.phone }}</a>
           <div class="contact__actions">
-            <a class="btn btn--outline btn--small" href="tel:{{ p.phone | remove: ' ' }}">Call me</a>
+            <a class="btn btn--outline btn--small" href="tel:{{ p.phone | remove: ' ' }}">{{ t.call_me }}</a>
           </div>
         </div>
       </div>

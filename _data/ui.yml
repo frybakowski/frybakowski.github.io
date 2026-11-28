@@ -1,0 +1,52 @@
+en:
+  nav_about: About
+  nav_experience: Experience
+  nav_skills: Skills
+  nav_contact: Contact
+  email_me: "Email me &rarr;"
+  toggle_menu: Toggle menu
+  nav_label: Main
+  language: Language
+  see_experience: "See my experience &rarr;"
+  about_me: About me
+  scroll_about: Scroll to About
+  portrait_alt: "Portrait of"
+  about_eyebrow: About me
+  experience_eyebrow: Experience
+  experience_title: "Where I have [worked]."
+  skills_eyebrow: Skills
+  skills_title: "What I [work with]."
+  contact_eyebrow: Contact
+  contact_title: "Let's [talk]."
+  label_email: Email
+  label_phone: Phone
+  write_me: Write to me
+  copy_email: Copy email
+  copied: Copied!
+  call_me: Call me
+pl:
+  nav_about: O mnie
+  nav_experience: Doświadczenie
+  nav_skills: Umiejętności
+  nav_contact: Kontakt
+  email_me: "Napisz do mnie &rarr;"
+  toggle_menu: Przełącz menu
+  nav_label: Główna
+  language: Język
+  see_experience: "Zobacz doświadczenie &rarr;"
+  about_me: O mnie
+  scroll_about: Przewiń do sekcji O mnie
+  portrait_alt: "Portret:"
+  about_eyebrow: O mnie
+  experience_eyebrow: Doświadczenie
+  experience_title: "Gdzie [pracowałem]."
+  skills_eyebrow: Umiejętności
+  skills_title: "Z czym [pracuję]."
+  contact_eyebrow: Kontakt
+  contact_title: "[Porozmawiajmy]."
+  label_email: Email
+  label_phone: Telefon
+  write_me: Napisz do mnie
+  copy_email: Skopiuj email
+  copied: Skopiowano!
+  call_me: Zadzwoń

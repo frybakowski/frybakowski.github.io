@@ -1,0 +1,8 @@
+{%- assign lang = page.lang | default: site.lang -%}
+{%- if lang == 'pl' -%}
+{%- assign cv = site.data.cv_pl -%}
+{%- assign t = site.data.ui.pl -%}
+{%- else -%}
+{%- assign cv = site.data.cv -%}
+{%- assign t = site.data.ui.en -%}
+{%- endif -%}

@@ -15,7 +15,7 @@ plugins:
   - jekyll-seo-tag
 
 include: [_pages]
-exclude: [Gemfile, Gemfile.lock, PLAN.md, README.md, LICENCE.md, vendor, cv, Rybakowski_Filip_CV.docx.pdf]
+exclude: [Gemfile, Gemfile.lock, PLAN.md, README.md, LICENCE.md, vendor, cv, applications, Rybakowski_Filip_CV.docx.pdf]
 
 defaults:
   - scope:

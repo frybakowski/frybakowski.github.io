@@ -163,6 +163,17 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
     }
   }
 
+  &__lang {
+    display: flex;
+    gap: 0.25rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    a, span { padding: 0.25rem 0.5rem; border-radius: 6px; }
+    a { color: var(--text-muted); &:hover { color: var(--text); background: var(--bg-alt); } }
+    span { color: var(--text); background: var(--glow); }
+  }
+
   &__progress {
     position: absolute;
     left: 0;

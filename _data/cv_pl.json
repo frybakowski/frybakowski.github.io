@@ -1,0 +1,275 @@
+{
+  "profile": {
+    "name": "Filip Rybakowski",
+    "role": "Inżynier oprogramowania · Full-stack i architektura",
+    "headline": "Buduję [skalowalne] produkty od początku do końca, kodem i z AI.",
+    "intro": "Inżynier oprogramowania z ponad 10-letnim doświadczeniem w aplikacjach webowych, mobilnych i desktopowych. Odpowiadam za cały cykl życia produktu, od frontendu i backendu po wdrożenia i utrzymanie, a na co dzień pracuję z agentami AI, żeby robić to szybciej i bezpieczniej.",
+    "email": "filip.rybakowski@gmail.com",
+    "phone": "+48 665 469 526",
+    "location": "Zdalnie · Polska (Poznań)",
+    "cvSummary": "Inżynier oprogramowania i architekt z ponad 10-letnim doświadczeniem w aplikacjach webowych, mobilnych i desktopowych, odpowiadający za produkty od początku do końca: frontend, backend, CI/CD, publikacje w sklepach i utrzymanie. Codziennie używam Claude Code na każdym etapie pracy i buduję wokół niego narzędzia dla zespołu. Otwarty na pracę zdalną.",
+    "photo": "/assets/img/avatar.webp"
+  },
+  "about": {
+    "title": "Odpowiadam za oprogramowanie [od pomysłu do produkcji].",
+    "paragraphs": [
+      "Jestem inżynierem oprogramowania i architektem, który pracuje w całym stosie i na każdym etapie życia produktu: React, TypeScript i React Native po stronie frontendu, Node.js, Meteor i MongoDB po stronie backendu oraz Docker z pipeline'ami CI/CD, wdrożenia i bieżące utrzymanie, żeby to wszystko działało. Tworzę produkty webowe, mobilne i desktopowe, a także samodzielnie zbudowałem i opublikowałem gry mobilne oraz niezależne produkty od początku do końca.",
+      "Dzięki AI na każdym etapie tworzenia oprogramowania jeden inżynier może dziś odpowiadać za wiele obszarów, od interfejsu po infrastrukturę i skalowalność. Codziennie używam Claude Code do planowania, implementacji, code review i testów oraz buduję wokół niego narzędzia zespołowe: własne wtyczki do code review, generowania testów i planowania zadań. Kształtowałem architekturę systemów, prowadziłem publikacje aplikacji mobilnych w Google Play i App Store i lubię pracę w zespołach zwinnych nad produktami, na których ludzie polegają."
+    ],
+    "stats": [
+      {
+        "value": "10+",
+        "label": "Lat doświadczenia"
+      },
+      {
+        "value": "3",
+        "label": "Platformy: web, mobile, desktop"
+      }
+    ],
+    "areas": {
+      "title": "Obszary, za które biorę odpowiedzialność",
+      "items": [
+        "Frontend",
+        "Backend",
+        "Mobile",
+        "DevOps i CI/CD",
+        "Wdrożenia i publikacje",
+        "Skalowalność",
+        "Utrzymanie"
+      ]
+    }
+  },
+  "education": {
+    "period": "2012 - 2016",
+    "school": "Politechnika Poznańska",
+    "degree": "Inżynier informatyki"
+  },
+  "experience": [
+    {
+      "period": "2021 - obecnie",
+      "role": "Inżynier oprogramowania i architekt frontendu",
+      "project": "Wieloplatformowy zestaw produktów webowych i mobilnych",
+      "points": [
+        "Odpowiadam za architekturę frontendu dwóch aplikacji webowych i dwóch aplikacji React Native: wspólne biblioteki komponentów web i mobile dla spójnego interfejsu, granice modułów, konwencje pobierania danych i narzędzia budowania. Główny autor panelu administracyjnego, biblioteki komponentów webowych (67 historii Storybook) i najnowszej aplikacji React Native.",
+        "W pełni odpowiadam za aplikacje React Native od początku do końca: implementacja, wydania, strony w sklepach i utrzymanie w Google Play i App Store.",
+        "Buduję i utrzymuję CI/CD, przeniosłem je z Jenkinsa na Azure Pipelines: parametryzowane pipeline'y (fastlane, Gradle) budujące, podpisujące i publikujące aplikacje mobilne w TestFlight i Google Play.",
+        "Zaimplementowałem funkcje czasu rzeczywistego z SignalR oraz uwierzytelnianie firmowe z Azure AD B2C (MSAL).",
+        "Codziennie pracuję z Claude Code, z AI na każdym etapie: analiza i planowanie zadań, implementacja, code review i pisanie testów.",
+        "Zbudowałem i utrzymuję wspólny marketplace wtyczek Claude Code używany w sześciu repozytoriach frontendowych: wieloagentowe code review, generowanie testów i opisów zmian oraz analiza zadań z Jiry. Gotowe konwencje zespołu sprawiają, że agenci nie odbudowują kontekstu przy każdym uruchomieniu, co przyspieszyło pracę i zaoszczędziło tokeny."
+      ]
+    },
+    {
+      "period": "2019 - 2026",
+      "role": "Inżynier oprogramowania (Fullstack)",
+      "project": "Platforma alarmowa czasu rzeczywistego dla ochrony zdrowia",
+      "points": [
+        "Kształtowałem architekturę w pierwszych latach i rozwijałem ją dalej, w zmiennym zespole 10+ osób: modularny backend w Meteor i klient w React dostarczający krytyczne alarmy personelowi na Androidzie, iOS i Windows, z wewnętrzną szyną zdarzeń i przepływem danych w czasie rzeczywistym.",
+        "Współtworzyłem model bezpieczeństwa i danych (autoryzacja na poziomie metod, szyfrowane dane pacjentów, audyt dostępu) oraz architekturę integracji.",
+        "Zintegrowałem zewnętrzne systemy przywoławcze, domofonowe i urządzenia przez RabbitMQ (AMQP), a także rozmowy audio SIP i WebRTC, dla kilku placówek medycznych.",
+        "Wprowadziłem testy integracyjne i przeglądarkowe, skonteneryzowałem usługę i przeniosłem wdrażanie do CI/CD na Jenkinsie i GitLabie.",
+        "Codziennie pracuję z Claude Code, z AI na każdym etapie: analiza i planowanie zadań, implementacja, code review i pisanie testów.",
+        "W codziennej pracy używam zespołowych wtyczek Claude Code: wieloagentowego pipeline'u code review (poprawność, bezpieczeństwo, model danych, spójność API, ryzyko regresji, adwersarz, ocena pewności), przygotowania testów i planowania implementacji, z gotowym kontekstem i wytycznymi, które przyspieszają i tanią uruchomienia agentów."
+      ]
+    },
+    {
+      "period": "2024 - 2025",
+      "role": "Niezależny inżynier i architekt (cały produkt)",
+      "project": "Wielojęzyczny serwis z kolorowankami do druku",
+      "points": [
+        "Samodzielnie zaprojektowałem architekturę i zbudowałem cały produkt: bazę danych, CMS i stronę w Next.js z tysiącami podstron w 10 językach, generowanie statyczne, SEO, Google Consent Mode v2 oraz integrację reklam i analityki.",
+        "Prowadzę headless CMS (Strapi) na PostgreSQL, wdrożony z Docker Compose, nginx i PM2.",
+        "Zautomatyzowałem pipeline treści: masowy import, obróbkę obrazów i znaki wodne (Sharp) oraz opisy generowane przez AI przez API OpenAI."
+      ]
+    },
+    {
+      "period": "2023",
+      "role": "Freelancer, inżynier i architekt (cały produkt)",
+      "project": "Serwis do wyszukiwania numerów ksiąg wieczystych",
+      "points": [
+        "Zaprojektowałem architekturę i zbudowałem serwis internetowy, który znajduje numery ksiąg wieczystych i hipotecznych na podstawie numerów działek, od pomysłu do produkcji.",
+        "Zaimplementowałem konta użytkowników i uwierzytelnianie, płatne zamówienia z płatnościami Stripe oraz REST API na backendzie w Node.js, na danych obejmujących miliony działek, dla płacących klientów.",
+        "Zająłem się też całością wokół produktu: webhookami płatności, obsługą danych użytkowników i bieżącą eksploatacją."
+      ]
+    },
+    {
+      "period": "2018 - 2020",
+      "role": "Twórca gier (jedyny programista, cały produkt)",
+      "project": "Dwie mobilne gry biznesowe na Androida i iOS",
+      "points": [
+        "Stworzyłem dwie opublikowane gry, Rat Race: The Factory i Dino Zoo Tycoon, odpowiadając za wszystko od projektu gry po publikację w sklepach. Obie działały przez kilka lat, z dziesiątkami tysięcy pobrań, reklamami i zakupami w aplikacji.",
+        "Zaprojektowałem mechanikę i ekonomię gier oraz przygotowałem zasoby: grafikę, interfejs, animacje i dźwięk.",
+        "Zaimplementowałem gry w ES6 na silniku Phaser z Webpackiem i Babelem, spakowałem je jako natywne aplikacje w Cordova i zlokalizowałem.",
+        "Zintegrowałem monetyzację (reklamy AdMob, usunięcie reklam i inne zakupy w aplikacji w Google Play) oraz udostępnianie na Facebooku.",
+        "Prowadziłem publikacje: podpisywanie aplikacji, strony w sklepach, politykę prywatności i aktualizacje w Google Play i App Store."
+      ]
+    },
+    {
+      "period": "2018 - 2019",
+      "role": "Inżynier oprogramowania, aplikacje webowe",
+      "project": "Duży portal publiczny",
+      "points": [
+        "Zbudowałem architekturę frontendu i responsywny system projektowy.",
+        "Zadbałem o wydajność i zgodność między przeglądarkami."
+      ]
+    },
+    {
+      "period": "2017 - 2018",
+      "role": "Inżynier oprogramowania, aplikacje webowe",
+      "project": "Moduł platformy rezerwacyjnej",
+      "points": [
+        "Dostarczyłem nowy moduł w serwisie rezerwacyjnym o dużym ruchu, z naciskiem na strukturę frontendu i wydajność."
+      ]
+    },
+    {
+      "period": "2015 - 2017",
+      "role": "Inżynier oprogramowania (JavaScript)",
+      "project": "Początek kariery: CRM, platforma rekrutacyjna, komponenty webowe, intranet",
+      "points": [
+        "Pracowałem przy kilku produktach webowych, od CRM i platform rekrutacyjnych po biblioteki komponentów.",
+        "Zbudowałem szeroką podstawę w testach jednostkowych, E2E i funkcjonalnych oraz w narzędziach budowania."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Inżynieria wspierana AI",
+      "core": [
+        "Claude Code",
+        "Przepływy agentowe",
+        "AI na każdym etapie pracy"
+      ],
+      "more": [
+        "Własne wtyczki, agenci i skille",
+        "Marketplace'y wtyczek",
+        "Code review z AI",
+        "Generowanie testów z AI",
+        "Planowanie zadań z AI",
+        "Prompt engineering",
+        "MCP"
+      ]
+    },
+    {
+      "title": "Architektura i odpowiedzialność",
+      "core": [
+        "Architektura systemów",
+        "Odpowiedzialność za całość",
+        "Code review"
+      ],
+      "more": [
+        "Modularne monolity",
+        "Systemy czasu rzeczywistego",
+        "Projektowanie integracji",
+        "Modelowanie danych",
+        "Decyzje techniczne"
+      ]
+    },
+    {
+      "title": "Frontend",
+      "core": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "HTML5",
+        "SCSS"
+      ],
+      "more": [
+        "Angular",
+        "Tailwind CSS",
+        "Material UI",
+        "Styled Components",
+        "Storybook",
+        "i18n",
+        "SEO",
+        "Dostępność"
+      ]
+    },
+    {
+      "title": "Backend i dane",
+      "core": [
+        "Node.js",
+        "REST API",
+        "WebSockets",
+        "MongoDB",
+        "PostgreSQL"
+      ],
+      "more": [
+        "Meteor",
+        "Strapi",
+        "Stripe",
+        "SignalR",
+        "RabbitMQ",
+        "SIP / WebRTC"
+      ]
+    },
+    {
+      "title": "Mobile i desktop",
+      "core": [
+        "React Native",
+        "Cordova",
+        "Electron"
+      ],
+      "more": [
+        "Android",
+        "iOS",
+        "Google Play",
+        "App Store",
+        "Wdrożenia i utrzymanie"
+      ]
+    },
+    {
+      "title": "Tworzenie gier",
+      "core": [
+        "Phaser",
+        "Projektowanie gier"
+      ],
+      "more": [
+        "Tworzenie zasobów",
+        "AdMob",
+        "Zakupy w aplikacji",
+        "Publikacje w sklepach"
+      ]
+    },
+    {
+      "title": "Testowanie",
+      "core": [
+        "Jest",
+        "Mocha"
+      ],
+      "more": [
+        "Selenium",
+        "Pytest",
+        "Karma",
+        "Protractor",
+        "Testy integracyjne"
+      ]
+    },
+    {
+      "title": "DevOps i sposób pracy",
+      "core": [
+        "CI/CD",
+        "Jenkins",
+        "Docker",
+        "Git",
+        "Agile"
+      ],
+      "more": [
+        "Azure",
+        "GitLab CI",
+        "Pipeline'y na maszynach wirtualnych",
+        "Automatyzacja buildów mobilnych",
+        "Webpack",
+        "Rollup"
+      ]
+    }
+  ],
+  "contact": {
+    "text": "Masz projekt, rolę albo po prostu pytanie? Napisz do mnie, zwykle odpowiadam w ciągu doby.",
+    "topics": [
+      "Tworzenie produktów full-stack, od początku do końca",
+      "Architektura i decyzje techniczne",
+      "Procesy i narzędzia inżynierii wspieranej AI",
+      "Publikacja aplikacji mobilnych w Google Play i App Store"
+    ]
+  }
+}

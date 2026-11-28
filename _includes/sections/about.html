@@ -1,9 +1,10 @@
-{% assign about = site.data.cv.about %}
+{% include i18n.html %}
+{% assign about = cv.about %}
 <section class="section" id="about">
   <div class="container">
     <div class="about reveal">
       <div>
-        <p class="eyebrow">About me</p>
+        <p class="eyebrow">{{ t.about_eyebrow }}</p>
         <h2 class="section__title">{{ about.title | replace: "[", "<em>" | replace: "]", "</em>" }}</h2>
       </div>
       <div>

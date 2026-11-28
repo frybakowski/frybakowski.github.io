@@ -19,9 +19,17 @@
   if (copyBtn && navigator.clipboard) {
     copyBtn.addEventListener('click', function () {
       navigator.clipboard.writeText(copyBtn.dataset.copy).then(function () {
-        copyBtn.textContent = 'Copied!';
-        setTimeout(function () { copyBtn.textContent = 'Copy email'; }, 2000);
+        copyBtn.textContent = copyBtn.dataset.copied;
+        setTimeout(function () { copyBtn.textContent = copyBtn.dataset.label; }, 2000);
       });
+    });
+  }
+
+  // keep the current section when switching language
+  var langSwitch = document.querySelector('[data-lang-switch]');
+  if (langSwitch) {
+    langSwitch.addEventListener('click', function () {
+      langSwitch.hash = location.hash;
     });
   }
 
