@@ -5,6 +5,22 @@
     <p class="eyebrow">{{ t.experience_eyebrow }}</p>
     <h2 class="section__title">{{ t.experience_title | replace: "[", "<em>" | replace: "]", "</em>" }}</h2>
     <ol class="timeline">
+      {% for project in cv.projects %}
+      <li class="timeline__item reveal">
+        <p class="timeline__period">{{ project.period }}</p>
+        <div class="card">
+          <h3>{{ project.title }}</h3>
+          <p class="timeline__project">{{ project.kind }}</p>
+          <ul class="timeline__points">
+            <li>{{ project.description }}</li>
+            {% for point in project.points %}<li>{{ point }}</li>{% endfor %}
+          </ul>
+          <ul class="tags">
+            {% for tag in project.tech %}<li>{{ tag }}</li>{% endfor %}
+          </ul>
+        </div>
+      </li>
+      {% endfor %}
       {% for job in cv.experience %}
       {% assign tech = site.data.cv.experience[forloop.index0].tech %}
       <li class="timeline__item reveal">

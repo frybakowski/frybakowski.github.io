@@ -1,20 +1,21 @@
 {
   "profile": {
     "name": "Filip Rybakowski",
-    "role": "Software Engineer · Full-stack and Architecture",
-    "headline": "Building [scalable] products end to end, with code and AI.",
-    "intro": "Software engineer with 10+ years across web, mobile and desktop. I take responsibility for the whole lifecycle, from frontend and backend to delivery and maintenance, and use AI agents every day to do it faster and safer.",
+    "role": "AI Engineer · Agents, MCP, RAG · Full-stack",
+    "headline": "Building [reliable] AI agents and products, end to end.",
+    "intro": "AI engineer with a full-stack background and 10+ years across web, mobile and desktop. I build LLM agents, MCP servers and retrieval systems in Python and TypeScript, with guardrails and human approval, and use AI agents every day across the whole development flow.",
     "email": "filip.rybakowski@gmail.com",
     "phone": "+48 665 469 526",
     "location": "Remote · Poland (Poznan)",
     "cvSummary": "Software engineer and architect with 10+ years across web, mobile and desktop, owning products end to end: frontend, backend, CI/CD, store releases and maintenance. Use Claude Code daily at every stage of development and build team plugins around it. Open to remote work worldwide.",
-    "photo": "/assets/img/avatar.webp"
+    "photo": "/assets/img/avatar.webp",
+    "linkedin": "https://www.linkedin.com/in/frybakowski/"
   },
   "about": {
-    "title": "Owning software from [idea to production].",
+    "title": "Building AI systems [from idea to production].",
     "paragraphs": [
-      "I'm a software engineer and architect who works across the whole stack and lifecycle: React, TypeScript and React Native on the front, Node.js, Meteor and MongoDB on the back, and Docker with CI/CD pipelines, releases and ongoing maintenance to run it all. I ship web, mobile and desktop products, and I have also built and published mobile games and independent products end to end.",
-      "With AI in every stage of development, one engineer can now carry responsibility across many areas, from interface to infrastructure and scalability. I use Claude Code daily for planning, implementation, review and testing, and build the team tooling around it: custom plugins for code review, test generation and task planning. I have shaped system architecture, owned mobile releases on Google Play and the App Store, and like working in agile teams on products people rely on."
+      "I'm an AI engineer with a full-stack background. I build LLM-powered systems in Python and TypeScript: agents on the Claude Agent SDK, MCP servers that expose real systems as tools, and retrieval over company knowledge with pgvector, with guardrails and human approval around what an agent is allowed to do. I care about making AI useful in production: answers grounded in real data, constrained tool access and designs that hold up beyond a demo.",
+      "My engineering base is React, TypeScript and React Native on the front, Node.js with MongoDB or PostgreSQL on the back, and Docker with CI/CD, releases and maintenance to run it all, on web, mobile and desktop products where security and reliability matter. I use Claude Code daily at every stage of development, from planning and implementation to code review, tests and documentation, and build the team tooling around it: custom plugins for code review, test generation and task planning."
     ],
     "stats": [
       {
@@ -29,13 +30,14 @@
     "areas": {
       "title": "Areas I take ownership of",
       "items": [
+        "AI agents and MCP",
+        "RAG",
         "Frontend",
         "Backend",
         "Mobile",
         "DevOps and CI/CD",
         "Deployment and releases",
-        "Scalability",
-        "Maintenance"
+        "Scalability"
       ]
     }
   },
@@ -54,7 +56,7 @@
         "Fully responsible for the React Native apps end to end: implementation, releases, store listings and maintenance on Google Play and the App Store.",
         "Build and maintain CI/CD, moved from Jenkins to Azure Pipelines: parameterised pipelines (fastlane, Gradle) that build, sign and publish the mobile apps to TestFlight and Google Play.",
         "Implemented real-time features with SignalR and enterprise authentication with Azure AD B2C (MSAL).",
-        "Work with Claude Code daily, with AI in every stage of the flow: task analysis and planning, implementation, code review and test writing.",
+        "Work with Claude Code daily, with AI in every stage of the flow: task analysis and planning, implementation, code review, test writing and documentation.",
         "Built and maintain a shared Claude Code plugin marketplace used across six frontend repositories: multi-agent code review, test and changelog generation, and Jira-aware task analysis. Predefined team conventions mean agents do not rebuild context on every run, which sped up delivery and saved tokens."
       ],
       "tech": [
@@ -89,7 +91,7 @@
         "Contributed to the security and data model (method-level authorization, encrypted patient data, audited access) and to the integration architecture.",
         "Integrated external nurse-call, intercom and device systems over RabbitMQ (AMQP), plus SIP and WebRTC audio calls, for several healthcare facilities.",
         "Introduced integration and browser tests, Dockerized the service and moved delivery to CI/CD on Jenkins and GitLab.",
-        "Work with Claude Code daily, with AI in every stage of the flow: task analysis and planning, implementation, code review and test writing.",
+        "Work with Claude Code daily, with AI in every stage of the flow: task analysis and planning, implementation, code review, test writing and documentation.",
         "Use the team's custom Claude Code plugins in daily work: a multi-agent code review pipeline (correctness, security, data model, API integrity, regression risk, adversarial challenger, confidence scoring), test preparation and implementation planning, with predefined context and review guidelines that make agent runs faster and cheaper."
       ],
       "tech": [
@@ -232,7 +234,26 @@
   ],
   "skills": [
     {
-      "title": "AI-assisted engineering",
+      "title": "AI and LLM engineering",
+      "core": [
+        "Python",
+        "LLM agents",
+        "MCP",
+        "RAG"
+      ],
+      "more": [
+        "Claude Agent SDK",
+        "FastAPI",
+        "pgvector",
+        "Guardrails",
+        "Human-in-the-loop",
+        "Prompt engineering",
+        "OpenAI API",
+        "Retrieval evaluation"
+      ]
+    },
+    {
+      "title": "AI-assisted development",
       "core": [
         "Claude Code",
         "Agentic workflows",
@@ -243,9 +264,7 @@
         "Plugin marketplaces",
         "AI code review",
         "AI test generation",
-        "AI task planning",
-        "Prompt engineering",
-        "MCP"
+        "AI task planning"
       ]
     },
     {
@@ -365,78 +384,36 @@
   ],
   "projects": [
     {
-      "title": "Real-time alarm platform for healthcare",
-      "kind": "Fullstack: web, Android, iOS, desktop",
-      "description": "Delivers critical alarms from nurse-call systems, intercoms and devices to the right staff member within seconds, with audio calls and escalation. Built for reliability, real-time sync and one codebase for every platform.",
+      "title": "Alarm triage assistant",
+      "kind": "Personal project · Python, agents, MCP, RAG",
+      "description": "An LLM assistant that triages simulated nurse-call alarms and proposes a priority and next action, with a human approving every escalation.",
+      "points": [
+        "Agent on the Claude Agent SDK (Python) that uses MCP tools and retrieval and returns structured output.",
+        "MCP server in Python (official SDK, pydantic-validated tools, stdio and streamable HTTP) exposing alarm operations to any MCP-capable client.",
+        "RAG over care procedures: section-aware chunking, embeddings in PostgreSQL with pgvector, hybrid retrieval (vector and full-text) with reranking, measured with recall@k.",
+        "Guardrails: alarm text treated as untrusted input and a tool allow-list enforced by an SDK hook."
+      ],
       "tech": [
-        "Meteor",
-        "Node.js",
-        "React",
-        "Cordova",
-        "Electron",
-        "MongoDB",
-        "RabbitMQ",
-        "WebRTC"
-      ]
-    },
-    {
-      "title": "Cross-platform web and mobile product suite",
-      "kind": "Frontend: web and React Native",
-      "description": "A family of web apps and mobile apps sharing component libraries, enterprise login and real-time updates, with strong focus on performance, consistency and testability.",
-      "tech": [
-        "React",
-        "React Native",
-        "TypeScript",
-        "SignalR",
-        "Storybook",
-        "Jest"
-      ]
-    },
-    {
-      "title": "Mobile business-simulation games",
-      "kind": "Game development: Android and iOS",
-      "description": "Two published mobile games built end to end, from game design, graphics and audio to implementation, monetization and store release.",
-      "tech": [
-        "Phaser",
-        "JavaScript (ES6)",
-        "Webpack",
-        "Cordova",
-        "AdMob",
-        "In-app purchases"
-      ]
-    },
-    {
-      "title": "Land registry number lookup service",
-      "kind": "Fullstack: web, payments",
-      "description": "A paid web service that finds land and mortgage register numbers from parcel numbers, with user accounts, Stripe payments and a REST API.",
-      "tech": [
-        "React",
-        "Node.js",
-        "REST API",
-        "Stripe"
-      ]
-    },
-    {
-      "title": "Multilingual coloring pages service",
-      "kind": "Fullstack: Next.js, headless CMS, AI",
-      "description": "A full printable coloring pages service in 10 languages: Next.js frontend, Strapi CMS with PostgreSQL, an automated image and content pipeline and AI-generated descriptions, architected, built and run independently.",
-      "tech": [
-        "Next.js",
-        "Tailwind CSS",
-        "Strapi",
+        "Python",
+        "FastAPI",
+        "Claude Agent SDK",
+        "MCP",
+        "RAG",
         "PostgreSQL",
-        "Docker",
-        "OpenAI API"
-      ]
+        "pgvector",
+        "pytest",
+        "Docker"
+      ],
+      "period": "2026 - Present"
     }
   ],
   "contact": {
     "text": "Have a project, a role or just a question? Write to me, I usually reply within a day.",
     "topics": [
+      "AI agents, MCP servers and RAG for real products",
       "Fullstack product development, end to end",
       "Architecture and technical decisions",
-      "AI-assisted engineering workflows and tooling",
-      "Mobile app delivery to Google Play and the App Store"
+      "AI-assisted engineering workflows and tooling"
     ]
   }
 }

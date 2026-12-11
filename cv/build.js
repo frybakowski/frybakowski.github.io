@@ -24,7 +24,7 @@ const MAX_POINTS = 7;
 const p = { ...cv.profile, ...(variant.profile || {}) };
 const WEBSITE = variant.website || 'frybakowski.github.io';
 const LANGUAGES = variant.languages || [['Polish', 'native'], ['English', 'B2, used daily with international clients']];
-const L = { lang: 'en', present: 'Present', summary: 'Summary', experience: 'Experience', skills: 'Skills', education: 'Education', languages: 'Languages', technologies: 'Technologies:', ...(variant.labels || {}) };
+const L = { lang: 'en', present: 'Present', summary: 'Summary', experience: 'Experience', projects: 'Personal projects', skills: 'Skills', education: 'Education', languages: 'Languages', technologies: 'Technologies:', ...(variant.labels || {}) };
 const education = { ...cv.education, ...(variant.education || {}) };
 // Dated tools that add noise to a 2026 CV (still listed on the website).
 const CV_SKILLS_DROP = new Set(['Karma', 'Protractor', 'Webpack', 'Rollup', 'Technical decisions', 'Asset creation', 'Store releases']);
@@ -50,6 +50,14 @@ const skills = (variant.skills
   ? variant.skills.map(([title, list]) => `<tr><th>${esc(title)}</th><td>${esc(list)}</td></tr>`)
   : cv.skills.map(g =>
     `<tr><th>${esc(g.title)}</th><td>${[...g.core, ...g.more].filter(s => !CV_SKILLS_DROP.has(s)).map(esc).join(', ')}</td></tr>`)).join('');
+
+const projectsHtml = (variant.projects || []).length ? `${variant.projectsInExperience ? '' : `<h2>${esc(L.projects)}</h2>`}${variant.projects.map(pr => `
+  <article>
+    <div class="row"><h3>${esc(pr.title)}</h3><span class="period">${esc(pr.status || '')}</span></div>
+    <p class="meta">${pr.kind || ''}</p>
+    <ul>${pr.points.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+    ${pr.tech ? `<p class="tech"><b>${esc(L.technologies)}</b> ${pr.tech.map(esc).join(', ')}</p>` : ''}
+  </article>`).join('')}` : '';
 
 const html = `<!doctype html>
 <html lang="${L.lang}"><head><meta charset="utf-8"><title>${esc(p.name)} - CV</title>
@@ -81,8 +89,8 @@ const html = `<!doctype html>
 <div class="role">${esc(p.role)}</div>
 <div class="contact"><span>${esc(p.email)}</span><span>${esc(p.phone)}</span><span>${esc(WEBSITE)}</span><span>${esc(p.location)}</span></div></header>
 <h2>${esc(L.summary)}</h2><p style="margin:0">${esc((variant.summary || p.cvSummary))}</p>
-<h2>${esc(L.experience)}</h2>${experience}
-<h2>${esc(L.skills)}</h2><table>${skills}</table>
+<h2>${esc(L.experience)}</h2>${variant.projectsInExperience ? projectsHtml : ''}${experience}
+${variant.projectsInExperience ? '' : projectsHtml}<h2>${esc(L.skills)}</h2><table>${skills}</table>
 <h2>${esc(L.education)}</h2>
 <div class="edu"><span><b>${esc(education.degree)}</b>, ${esc(education.school)}</span><span class="period">${esc(education.period.replace(' - ', ' – '))}</span></div>
 <h2>${esc(L.languages)}</h2>

@@ -35,3 +35,5 @@
 "GitLab CI": gitlab
 "Webpack": webpack
 "Rollup": rollupdotjs
+"Python": python
+"FastAPI": fastapi

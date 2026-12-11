@@ -1,20 +1,21 @@
 {
   "profile": {
     "name": "Filip Rybakowski",
-    "role": "Inżynier oprogramowania · Full-stack i architektura",
-    "headline": "Buduję [skalowalne] produkty od początku do końca, kodem i z AI.",
-    "intro": "Inżynier oprogramowania z ponad 10-letnim doświadczeniem w aplikacjach webowych, mobilnych i desktopowych. Odpowiadam za cały cykl życia produktu, od frontendu i backendu po wdrożenia i utrzymanie, a na co dzień pracuję z agentami AI, żeby robić to szybciej i bezpieczniej.",
+    "role": "Inżynier AI · Agenci, MCP, RAG · Full-stack",
+    "headline": "Buduję [niezawodnych] agentów AI i produkty, od początku do końca.",
+    "intro": "Inżynier AI z doświadczeniem full-stack i ponad 10 latami w aplikacjach webowych, mobilnych i desktopowych. Buduję agentów LLM, serwery MCP i systemy wyszukiwania w Pythonie i TypeScripcie, z zabezpieczeniami i zatwierdzaniem przez człowieka, a na co dzień pracuję z agentami AI na każdym etapie tworzenia oprogramowania.",
     "email": "filip.rybakowski@gmail.com",
     "phone": "+48 665 469 526",
     "location": "Zdalnie · Polska (Poznań)",
     "cvSummary": "Inżynier oprogramowania i architekt z ponad 10-letnim doświadczeniem w aplikacjach webowych, mobilnych i desktopowych, odpowiadający za produkty od początku do końca: frontend, backend, CI/CD, publikacje w sklepach i utrzymanie. Codziennie używam Claude Code na każdym etapie pracy i buduję wokół niego narzędzia dla zespołu. Otwarty na pracę zdalną.",
-    "photo": "/assets/img/avatar.webp"
+    "photo": "/assets/img/avatar.webp",
+    "linkedin": "https://www.linkedin.com/in/frybakowski/"
   },
   "about": {
-    "title": "Odpowiadam za oprogramowanie [od pomysłu do produkcji].",
+    "title": "Buduję systemy AI [od pomysłu do produkcji].",
     "paragraphs": [
-      "Jestem inżynierem oprogramowania i architektem, który pracuje w całym stosie i na każdym etapie życia produktu: React, TypeScript i React Native po stronie frontendu, Node.js, Meteor i MongoDB po stronie backendu oraz Docker z pipeline'ami CI/CD, wdrożenia i bieżące utrzymanie, żeby to wszystko działało. Tworzę produkty webowe, mobilne i desktopowe, a także samodzielnie zbudowałem i opublikowałem gry mobilne oraz niezależne produkty od początku do końca.",
-      "Dzięki AI na każdym etapie tworzenia oprogramowania jeden inżynier może dziś odpowiadać za wiele obszarów, od interfejsu po infrastrukturę i skalowalność. Codziennie używam Claude Code do planowania, implementacji, code review i testów oraz buduję wokół niego narzędzia zespołowe: własne wtyczki do code review, generowania testów i planowania zadań. Kształtowałem architekturę systemów, prowadziłem publikacje aplikacji mobilnych w Google Play i App Store i lubię pracę w zespołach zwinnych nad produktami, na których ludzie polegają."
+      "Jestem inżynierem AI z doświadczeniem full-stack. Buduję systemy oparte na LLM w Pythonie i TypeScripcie: agentów na Claude Agent SDK, serwery MCP, które udostępniają prawdziwe systemy jako narzędzia, oraz wyszukiwanie w wiedzy firmy z pgvector, z zabezpieczeniami i zatwierdzaniem przez człowieka wokół tego, co agent może zrobić. Zależy mi na tym, żeby AI działało na produkcji: odpowiedzi oparte na prawdziwych danych, ograniczony dostęp do narzędzi i rozwiązania, które wytrzymują więcej niż demo.",
+      "Moja baza inżynierska to React, TypeScript i React Native po stronie frontendu, Node.js z MongoDB lub PostgreSQL po stronie backendu oraz Docker z CI/CD, publikacje i utrzymanie, w produktach webowych, mobilnych i desktopowych, gdzie liczy się bezpieczeństwo i niezawodność. Codziennie używam Claude Code na każdym etapie pracy, od planowania i implementacji po code review, testy i dokumentację, i buduję wokół niego narzędzia zespołowe: własne wtyczki do code review, generowania testów i planowania zadań."
     ],
     "stats": [
       {
@@ -29,13 +30,14 @@
     "areas": {
       "title": "Obszary, za które biorę odpowiedzialność",
       "items": [
+        "Agenci AI i MCP",
+        "RAG",
         "Frontend",
         "Backend",
         "Mobile",
         "DevOps i CI/CD",
         "Wdrożenia i publikacje",
-        "Skalowalność",
-        "Utrzymanie"
+        "Skalowalność"
       ]
     }
   },
@@ -132,7 +134,26 @@
   ],
   "skills": [
     {
-      "title": "Inżynieria wspierana AI",
+      "title": "AI i inżynieria LLM",
+      "core": [
+        "Python",
+        "Agenci LLM",
+        "MCP",
+        "RAG"
+      ],
+      "more": [
+        "Claude Agent SDK",
+        "FastAPI",
+        "pgvector",
+        "Guardrails",
+        "Człowiek w pętli",
+        "Prompt engineering",
+        "OpenAI API",
+        "Ewaluacja wyszukiwania"
+      ]
+    },
+    {
+      "title": "Programowanie wspierane AI",
       "core": [
         "Claude Code",
         "Przepływy agentowe",
@@ -143,9 +164,7 @@
         "Marketplace'y wtyczek",
         "Code review z AI",
         "Generowanie testów z AI",
-        "Planowanie zadań z AI",
-        "Prompt engineering",
-        "MCP"
+        "Planowanie zadań z AI"
       ]
     },
     {
@@ -266,10 +285,35 @@
   "contact": {
     "text": "Masz projekt, rolę albo po prostu pytanie? Napisz do mnie, zwykle odpowiadam w ciągu doby.",
     "topics": [
+      "Agenci AI, serwery MCP i RAG w prawdziwych produktach",
       "Tworzenie produktów full-stack, od początku do końca",
       "Architektura i decyzje techniczne",
-      "Procesy i narzędzia inżynierii wspieranej AI",
-      "Publikacja aplikacji mobilnych w Google Play i App Store"
+      "Procesy i narzędzia inżynierii wspieranej AI"
     ]
-  }
+  },
+  "projects": [
+    {
+      "title": "Asystent do triage'u alarmów",
+      "kind": "Projekt własny · Python, agenci, MCP, RAG",
+      "description": "Asystent LLM, który segreguje symulowane alarmy z systemu przyzywowego i proponuje priorytet oraz następny krok, a każdą eskalację zatwierdza człowiek.",
+      "points": [
+        "Agent na Claude Agent SDK (Python), który korzysta z narzędzi MCP i wyszukiwania i zwraca ustrukturyzowany wynik.",
+        "Serwer MCP w Pythonie (oficjalne SDK, narzędzia walidowane przez pydantic, stdio i streamable HTTP) udostępniający operacje na alarmach dowolnemu klientowi MCP.",
+        "RAG po procedurach opieki: dzielenie z uwzględnieniem sekcji, embeddingi w PostgreSQL z pgvector, wyszukiwanie hybrydowe (wektorowe i pełnotekstowe) z rerankingiem, mierzone recall@k.",
+        "Zabezpieczenia: tekst alarmu traktowany jako niezaufane wejście oraz lista dozwolonych narzędzi wymuszana przez hook SDK."
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "Claude Agent SDK",
+        "MCP",
+        "RAG",
+        "PostgreSQL",
+        "pgvector",
+        "pytest",
+        "Docker"
+      ],
+      "period": "2026 - obecnie"
+    }
+  ]
 }
